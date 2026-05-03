@@ -1,4 +1,3 @@
-# softwareengineeraqsa-spec.github.io
 # 🌐 Aqsa Pervaiz — Portfolio Website
 
 > Personal portfolio website of Aqsa Pervaiz — AI/ML Engineer from Pakistan 🇵🇰
